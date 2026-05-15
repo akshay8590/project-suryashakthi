@@ -1,0 +1,52 @@
+/.gradle
+.gradle-user/
+/build
+**/build/
+/local.properties
+/.idea
+*.iml
+/app/build/
+**/app/build/
+.gradle
+*.keystore
+*.jks
+*.hprof
+*.log
+.DS_Store
+/*.apk
+/*.ap_
+captures/
+.gradle/
+*/.externalNativeBuild/
+/.cxx/
+.idea/
+*.iml
+/.idea/*
+# Kotlin/IntelliJ
+out/
+
+# Android Studio Navigation Editor temp files
+.navigation/
+
+# Gradle Wrapper jar
+gradle-wrapper.jar
+
+# Keystore files
+keystore.properties
+
+# Ignore generated assets and metadata
+**/generated/
+**/intermediates/
+**/outputs/
+
+# Ignore local env files
+.env
+
+# Ignore Node modules if present
+node_modules/
+
+# Exclude secrets
+secrets.json
+
+# Optional: ignore IDE folders
+.vscode/
